@@ -1,0 +1,33 @@
+name: Problema em consulta ou documentação
+description: Relate uma divergência com contexto e evidência reproduzível.
+title: "[Problema]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Use apenas dados fictícios. Informe o arquivo e, quando aplicável, o número da consulta."
+  - type: input
+    id: local
+    attributes:
+      label: Arquivo e consulta ou seção
+      placeholder: "03_produtividade_equipes.sql, consulta 2"
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que aconteceu e o que você esperava?
+      description: Explique a diferença e a regra de negócio que sustenta sua expectativa.
+    validations:
+      required: true
+  - type: textarea
+    id: reproducao
+    attributes:
+      label: Como reproduzir ou verificar
+      description: Inclua uma amostra fictícia e o resultado obtido; para documentação, indique o trecho e a fonte da correção.
+    validations:
+      required: true
+  - type: input
+    id: ambiente
+    attributes:
+      label: Ambiente, se aplicável
+      placeholder: "Versão do PostgreSQL e cliente usado"

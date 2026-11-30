@@ -1,0 +1,30 @@
+name: Proposta de estudo ou melhoria
+description: Explique a pergunta de obra e o resultado que a melhoria deve produzir.
+title: "[Proposta]: "
+body:
+  - type: textarea
+    id: pergunta
+    attributes:
+      label: Que pergunta ou problema você quer resolver?
+      description: Relacione a proposta ao controle de medições, prazo, produtividade ou custos.
+    validations:
+      required: true
+  - type: textarea
+    id: dados
+    attributes:
+      label: Quais dados seriam necessários?
+      description: Descreva colunas, unidades e períodos com exemplos fictícios.
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: Como reconhecer um resultado correto?
+      description: Dê um exemplo da saída esperada e explique como conferir o cálculo.
+    validations:
+      required: true
+  - type: textarea
+    id: escopo
+    attributes:
+      label: Relação com o escopo atual
+      description: Indique se complementa uma consulta existente ou propõe um novo estudo. Prioridade e prazo serão definidos separadamente.
